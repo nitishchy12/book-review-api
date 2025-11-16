@@ -1,0 +1,28 @@
+{
+  "name": "online-book-review-api",
+  "version": "1.0.0",
+  "description": "Final project - Online Book Review application using Node.js and Express.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "books",
+    "reviews",
+    "jwt",
+    "session",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.0",
+    "express-session": "^1.18.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
